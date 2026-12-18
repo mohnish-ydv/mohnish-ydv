@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mohnish Raj
 
-<!--
-**mohnish-ydv/mohnish-ydv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build open-source Android apps. Small, fast, and honest about what they do: no ads, no tracking, no dark patterns.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island)
+
+A Dynamic Island-style live-activity pill for Android. It shows music, calls, charging and timers in one small pill that stays out of your way.
+
+- Works on Android 9 and above
+- No ads, no tracking, and no INTERNET permission
+- Open source under the MIT licence
+- Live charging watts, so you can see what your charger is actually doing
+
+[Download the latest release](https://github.com/mohnish-ydv/mohnish-island/releases/latest) · [Website](https://mohnish-ydv.github.io/mohnish-island/) · [Product Hunt](https://www.producthunt.com/products/mohnish-island) · [F-Droid repo](https://mohnish-ydv.github.io/mohnish-island-fdroid/repo)
+
+## What I care about when I build
+
+- Apps that do one thing well and stay lightweight
+- Privacy by design, not by promise
+- Shipping in the open and fixing what users actually report
+
+## Find me
+
+- Website: [mohnish-ydv.github.io/mohnish-island](https://mohnish-ydv.github.io/mohnish-island/)
+- Product Hunt: [Mohnish Island](https://www.producthunt.com/products/mohnish-island)
+- YouTube: [Mohnish Island](https://www.youtube.com/@mohnishisland)
+
+Bug reports and ideas are welcome in the [Mohnish Island issues](https://github.com/mohnish-ydv/mohnish-island/issues).
